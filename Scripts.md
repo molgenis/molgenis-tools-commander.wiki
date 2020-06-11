@@ -79,6 +79,10 @@ $value name
 # Here a default value is declared, so it does not need to be supplied as an argument
 $value surname  = "Johnson"
 
+# Both single quoted text and double quoted text are allowed
+$value single = 'Single quoted text so we can use "double" quoted text inside'
+$value double = "Double quoted text so we can use 'single' quoted text inside"
+
 # Text values are processed as templates, so you can use other values in them
 $value fullname = "{{name}} {{surname}}"
 
