@@ -1,5 +1,3 @@
-# Scripts
-
 You can run a series of commands in one go by putting them in a script. This can
 come in handy when you have to repeat a complex task many times or when you are
 automating a lenghty process like a MOLGENIS deployment.
