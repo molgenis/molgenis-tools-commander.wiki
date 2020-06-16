@@ -17,7 +17,7 @@ set app title "Henks's research portal"
 ```
 
 Scripts that are stored in your Commander's home folder (`~/.mcmd/scripts/`) can
-be run without specifying the path. Assuming the example script is
+be run without specifying the path. Assuming the `example` script is
 stored there, it can be run as follows:
 
 `mcmd run example`
