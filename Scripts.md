@@ -48,7 +48,7 @@ reading below to learn more about all the features.
 $value group
 $value name
 $value role = "manager"
-$input bool password : "Please enter the password of {{name}}"
+$input pass password : "Please enter the password of {{name}}"
 
 add group {{group}}
 add user {{name}}
