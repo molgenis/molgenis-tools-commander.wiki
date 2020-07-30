@@ -91,7 +91,7 @@ $value active = true
 ```
 
 ### `$input`
-To show input prompts while the script is running, use and `$input` declaration.
+To show input prompts while the script is running, use an `$input` declaration.
 You can ask the user to input _text_, _passwords_ or _yes/no_. Like with values,
 these inputs can then be used in templates.
 
