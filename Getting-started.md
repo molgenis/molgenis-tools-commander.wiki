@@ -1,14 +1,16 @@
 This guide will help you to set up the commander and it will explain the basic concepts.
 
 ## Running for the first time
-The first time you run the commander, a short guide will help you to configure it. Any command will
-trigger this installation guide, but you can also just go:
+The first time you run the commander, a short guide will help you to configure it. To run it, go:
 
 > `mcmd`
 
+(If you don't see the guide but get the help page instead, it means you have already ran the commander
+before.)
+
 When this is done, a folder will have been added to your home folder: `~/.mcmd/`. In this folder there
 will be a file called `mcmd.yaml`. This is the configuration file, and it will contain the settings
-you just entered. 
+you just entered. All the settings are explained further in the configuration file.S
 
 Feel free to take a look at all the commands that are available:
 
@@ -61,11 +63,17 @@ The commander can interact with more than one server. You can add and change ser
 configuration file, but actually it's easier to do this with commands. You can add a server with:
 
 > `mcmd config add host`
+>
+>![Adding a host](images/add-host.png)
 
 If you want to see information about the currently selected server, you can use:
 
 > `mcmd ping`
+>
+>![Checking the current server](images/ping.png)
 
 And finally, you can change the server with:
 
 > `mcmd config set host`
+>
+>![Setting a host](images/set-host.png)
