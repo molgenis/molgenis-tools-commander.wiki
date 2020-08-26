@@ -5,7 +5,7 @@ The first time you run the commander, a short guide will help you to configure i
 
 > `mcmd`
 
-(If you don't see the guide but get the help page instead, it means you have already ran the commander
+(If you don't see the guide but get the help page instead, it means you have already run the commander
 before.)
 
 When this is done, a folder will have been added to your home folder: `~/.mcmd/`. In this folder there
