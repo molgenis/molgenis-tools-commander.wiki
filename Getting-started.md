@@ -5,12 +5,12 @@ The first time you run the commander, a short guide will help you to configure i
 
 > `mcmd`
 
-(If you don't see the guide but get the help page instead, it means you have already ran the commander
+(If you don't see the guide but get the help page instead, it means you have already run the commander
 before.)
 
 When this is done, a folder will have been added to your home folder: `~/.mcmd/`. In this folder there
 will be a file called `mcmd.yaml`. This is the configuration file, and it will contain the settings
-you just entered. All the settings are explained further in the configuration file.S
+you just entered. All the settings are explained further in the configuration file.
 
 Feel free to take a look at all the commands that are available:
 
