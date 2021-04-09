@@ -26,6 +26,16 @@ Or if you have both Python 2 and 3 installed, run:
 pip3 install --upgrade molgenis-commander
 ```
 
+## Configuring
+When you run the commander for the first time a configuration file will be created. If you need to run this step non-interactively (in a docker build step for example) you can set a special environment variable:
+
+```
+export MCMD_INSTALL_NON_INTERACTIVE=True
+mcmd
+```
+
+This will make sure no questions are asked during installation and will create a configuration file with default values.
+
 ## Troubleshooting
 > I've installed the commander with `pip` but when I run `mcmd` I get an error referencing Python 2.x
 
